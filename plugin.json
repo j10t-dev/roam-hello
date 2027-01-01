@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "j10t.hello",
+	"version": "0.1.0",
+	"title": "Hello",
+	"description": "Gives agents one tool that returns a fixed greeting, to prove the plugin build loop."
+}
